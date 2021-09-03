@@ -10,6 +10,7 @@ The frequency distribution is used to record the frequency of each word type in 
 ## Question 3
 Yes, we can use a bar chart to show the frequency of the words.
 ``import pandas as pd
+
 ``import matplotlib.pyplot as plt
 ``import seaborn as sns
 ``all_fdist = nltk.FreqDist(clean_tokens).most_common(10)
